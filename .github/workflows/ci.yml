@@ -39,3 +39,4 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git commit -am "deploy $IMAGE"
           git push
+          
